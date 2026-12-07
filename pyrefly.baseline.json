@@ -1,0 +1,160 @@
+{
+  "errors": [
+    {
+      "line": 208,
+      "column": 14,
+      "stop_line": 208,
+      "stop_column": 28,
+      "path": "tests/recompute_needs_tensor_test.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `local_map` in module `spmd_types`",
+      "concise_description": "No attribute `local_map` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 208,
+      "column": 44,
+      "stop_line": 208,
+      "stop_column": 50,
+      "path": "tests/recompute_needs_tensor_test.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `S` in module `spmd_types`",
+      "concise_description": "No attribute `S` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 223,
+      "column": 17,
+      "stop_line": 223,
+      "stop_column": 33,
+      "path": "tests/recompute_needs_tensor_test.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `assert_type` in module `spmd_types`",
+      "concise_description": "No attribute `assert_type` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 223,
+      "column": 45,
+      "stop_line": 223,
+      "stop_column": 51,
+      "path": "tests/recompute_needs_tensor_test.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `S` in module `spmd_types`",
+      "concise_description": "No attribute `S` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 224,
+      "column": 17,
+      "stop_line": 224,
+      "stop_column": 33,
+      "path": "tests/recompute_needs_tensor_test.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `assert_type` in module `spmd_types`",
+      "concise_description": "No attribute `assert_type` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 224,
+      "column": 45,
+      "stop_line": 224,
+      "stop_column": 51,
+      "path": "tests/recompute_needs_tensor_test.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `R` in module `spmd_types`",
+      "concise_description": "No attribute `R` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 28,
+      "column": 38,
+      "stop_line": 28,
+      "stop_column": 86,
+      "path": "tests/tied_weights_test.py",
+      "code": -2,
+      "name": "bad-assignment",
+      "description": "`list[tuple[bool, ...]]` is not assignable to `list[tuple[bool, bool]]`",
+      "concise_description": "`list[tuple[bool, ...]]` is not assignable to `list[tuple[bool, bool]]`",
+      "severity": "error"
+    },
+    {
+      "line": 110,
+      "column": 9,
+      "stop_line": 110,
+      "stop_column": 32,
+      "path": "torch_remat/_api.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `no_typecheck` in module `spmd_types`",
+      "concise_description": "No attribute `no_typecheck` in module `spmd_types`",
+      "severity": "error"
+    },
+    {
+      "line": 1032,
+      "column": 32,
+      "stop_line": 1032,
+      "stop_column": 38,
+      "path": "torch_remat/_api.py",
+      "code": -2,
+      "name": "bad-argument-type",
+      "description": "Argument `torch_remat._api._SaveRecord` is not assignable to parameter `record` with type `remat.torch_remat._api._SaveRecord` in function `_rederive_saved_inputs`",
+      "concise_description": "Argument `torch_remat._api._SaveRecord` is not assignable to parameter `record` with type `remat.torch_remat._api._SaveRecord` in function `_rederive_saved_inputs`",
+      "severity": "error"
+    },
+    {
+      "line": 1033,
+      "column": 32,
+      "stop_line": 1033,
+      "stop_column": 38,
+      "path": "torch_remat/_api.py",
+      "code": -2,
+      "name": "bad-argument-type",
+      "description": "Argument `torch_remat._api._SaveRecord` is not assignable to parameter `record` with type `remat.torch_remat._api._SaveRecord` in function `_load_saved_outputs`",
+      "concise_description": "Argument `torch_remat._api._SaveRecord` is not assignable to parameter `record` with type `remat.torch_remat._api._SaveRecord` in function `_load_saved_outputs`",
+      "severity": "error"
+    },
+    {
+      "line": 1072,
+      "column": 34,
+      "stop_line": 1072,
+      "stop_column": 40,
+      "path": "torch_remat/_api.py",
+      "code": -2,
+      "name": "unsupported-operation",
+      "description": "Cannot set item in `dict[str, _SaveRecord]`\n  Argument `remat.torch_remat._api._SaveRecord` is not assignable to parameter `value` with type `torch_remat._api._SaveRecord` in function `dict.__setitem__`",
+      "concise_description": "Cannot set item in `dict[str, _SaveRecord]`",
+      "severity": "error"
+    },
+    {
+      "line": 1141,
+      "column": 33,
+      "stop_line": 1141,
+      "stop_column": 40,
+      "path": "torch_remat/_api.py",
+      "code": -2,
+      "name": "bad-argument-type",
+      "description": "Argument `remat.torch_remat._api._SaveOpForwardScratch` is not assignable to parameter `value` with type `torch_remat._api._SaveOpForwardScratch | None` in function `_contextvars.ContextVar.set`",
+      "concise_description": "Argument `remat.torch_remat._api._SaveOpForwardScratch` is not assignable to parameter `value` with type `torch_remat._api._SaveOpForwardScratch | None` in function `_contextvars.ContextVar.set`",
+      "severity": "error"
+    },
+    {
+      "line": 64,
+      "column": 5,
+      "stop_line": 64,
+      "stop_column": 48,
+      "path": "torch_remat/_recompute_boundary.py",
+      "code": -2,
+      "name": "missing-attribute",
+      "description": "No attribute `register_local_autograd_function` in module `spmd_types`",
+      "concise_description": "No attribute `register_local_autograd_function` in module `spmd_types`",
+      "severity": "error"
+    }
+  ]
+}
