@@ -1,8 +1,8 @@
 # Translated from the root ty.toml for Buildkite's Pyrefly check.
-errors.missing-import = false
 
-# First-party modules resolve from genai/msl, as on PYTHONPATH.
-search-path = [".."]
+# First-party modules resolve from genai/msl, as on PYTHONPATH, and the tests
+# import their helpers from tests/, which pytest puts on sys.path.
+search-path = ["..", "tests"]
 
 project-excludes = [
     "**/*_pb2.py",
